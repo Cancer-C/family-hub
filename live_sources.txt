@@ -1,0 +1,9 @@
+# 独立 IPTV 直播源清单（每行：名称|网址，以 # 开头不生效）
+# 1. m3u.ibert.me（HerbertHe/iptv-sources 自动更新）
+ibert-精选国内|https://m3u.ibert.me/cn_n.m3u
+ibert-综合|https://m3u.ibert.me/fmml_ipv6.m3u
+# 2. 其他高口碑稳定源（按需保留）
+IPTV4|https://live.zbds.top/tv/iptv4.m3u
+IPTV2026精简|https://raw.githubusercontent.com/jiandantv/IPTV2026/main/live_lite.m3u
+# 3. ngo5/IPTV（如链接变动去仓库复制 raw 地址替换即可）
+# ngo5|https://raw.githubusercontent.com/ngo5/IPTV/master/IPTV.m3u
