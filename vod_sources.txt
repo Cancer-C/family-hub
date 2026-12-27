@@ -1,7 +1,12 @@
-# 每行格式：站点名称|苹果CMS接口网址  或  [置顶]站点名称|接口网址
-# 仅填写你自行确认可用且合法的标准 JSON 接口（例如结尾类似 /api.php/provide/vod/）
-# 删掉行首 # 后生效；测速通过且排前 10 的站点会自动写入 tv.json，电视上不显示 [置顶] 字样
+# 独立点播源清单（每行：名称|网址，想置顶在前面加 [置顶]，以 # 开头不生效）
+# 核心置顶源（会强制写入 vod.json 顶部，跳过测速拦截）
+[置顶]影视仓|http://影视仓.com/
+[置顶]王小二|https://9280.kstore.vip/newwex.json
+[置顶]二月红|https://700sjro44343.vicp.fun/eggp/0211/tv.json
+[置顶]饭太硬|https://qist.wyfc.qzz.io/fty.json
+[置顶]饭太硬备用|http://fty.888484.xyz/tv
 
-# [置顶]电影主站|https://这里填你的接口/api.php/provide/vod/
-# 短剧专区|https://这里填你的短剧接口/api.php/provide/vod/
-# 备选影院|https://这里填备选接口/api.php/provide/vod/
+# 可选：其他公开单仓/采集站（会自动拆解里面的无 JAR 采集站并测速去重）
+肥猫|http://肥猫.com
+欧歌单仓|http://tv.nxog.top/m/
+天微单仓|http://tvkj.top/tvys/svip.json
