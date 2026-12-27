@@ -32,10 +32,10 @@ jobs:
     timeout-minutes: 15
     steps:
       - name: 拉取仓库
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: 准备 Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: "3.11"
 
@@ -61,10 +61,10 @@ jobs:
         uses: actions/configure-pages@v5
 
       - name: 打包发布文件
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v4
         with:
           path: "dist"
 
       - name: 发布到 GitHub 页面
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
