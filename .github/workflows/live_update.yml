@@ -1,0 +1,41 @@
+name: 每2小时自动测速直播源
+
+on:
+  schedule:
+    # 每 2 小时执行一次（UTC 偶整点）
+    - cron: "0 */2 * * *"
+  workflow_dispatch: {}
+  push:
+    branches:
+      - main
+    paths:
+      - "live_sources.txt"
+      - "live_updater.py"
+      - ".github/workflows/live_update.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  update-live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: 拉取并测速保留前5快线路
+        run: python live_updater.py
+
+      - name: 提交最新 live_top5.m3u
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add live_top5.m3u
+          if [ -n "$(git status --porcelain)" ]; then
+            git commit -m "chore: 每2小时自动更新直播 Top5"
+            git pull --rebase --autostash origin main
+            git push
+          fi
