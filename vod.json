@@ -1,0 +1,59 @@
+{
+  "spider": "",
+  "lives": [
+    {
+      "name": "家庭直播（Top5优选）",
+      "type": 0,
+      "url": "https://raw.githubusercontent.com/Cancer-C/family-hub/main/live_top5.m3u",
+      "playerType": 1,
+      "epg": "http://epg.51zmt.top:8000/api/diyp/?ch={name}&date={date}"
+    }
+  ],
+  "sites": [
+    {
+      "key": "pin_1",
+      "name": "影视仓",
+      "type": 1,
+      "api": "http://xn--5mqx81b535a.com/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "pin_2",
+      "name": "王小二",
+      "type": 1,
+      "api": "https://9280.kstore.vip/newwex.json",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "pin_3",
+      "name": "二月红",
+      "type": 1,
+      "api": "https://700sjro44343.vicp.fun/eggp/0211/tv.json",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "pin_4",
+      "name": "饭太硬",
+      "type": 1,
+      "api": "https://qist.wyfc.qzz.io/fty.json",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "pin_5",
+      "name": "饭太硬备用",
+      "type": 1,
+      "api": "http://fty.888484.xyz/tv",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    }
+  ]
+}
