@@ -10,25 +10,31 @@ https://0472.org/hls/cgtna.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV1
 http://173.208.212.130:8181/720p/cctv1.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV1
-http://cdn5.163189.xyz/163189/rthk33
-#EXTINF:-1 group-title="央视频道",CCTV1
 http://php.jdshipin.com/TVOD/iptv.php?id=rthk33
+#EXTINF:-1 group-title="央视频道",CCTV1
+http://cdn5.163189.xyz/163189/rthk33
 #EXTINF:-1 group-title="央视频道",CCTV2
 http://173.208.212.130:8181/720p/cctv2.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV2
-http://198.204.228.26/live/cctv2hd.m3u8
+http://204.12.221.218:8181/3m1080p/cctv2.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV2
 http://192.151.150.154/live/cctv2hd.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV3
 http://173.208.212.130:8181/720p/cctv3.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV3
-http://204.12.221.218:8181/3m1080p/cctv3.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv3hd
 #EXTINF:-1 group-title="央视频道",CCTV3
-http://173.208.234.146/live/cctv3.m3u8
+http://204.12.221.218:8181/3m1080p/cctv3.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV4
 http://173.208.212.130:8181/720p/cctv4.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV4亚洲
 http://173.208.212.130:8181/720p/cctv4.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV5
+http://173.208.212.130:8181/720p/cctv5.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV5
+http://gmxw.7766.org:808/hls/93/index.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV5+
+http://173.208.212.130:8181/720p/cctv5p.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV6
 http://173.208.212.130:8181/720p/cctv6.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV7
@@ -41,6 +47,12 @@ http://gmxw.7766.org:808/hls/96/index.m3u8
 http://173.208.212.130:8181/720p/cctv10.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV11
 http://173.208.212.130:8181/720p/cctv11.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV12
+http://173.208.212.130:8181/720p/cctv12.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV12
+http://124.165.251.82:85/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="央视频道",CCTV13
+http://173.208.212.130:8181/720p/cctv13.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV13
 http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV14
@@ -82,59 +94,61 @@ https://0472.org/hls/cgtnx.m3u8
 #EXTINF:-1 group-title="央视频道",CGTN阿语
 https://0472.org/hls/cgtna.m3u8
 #EXTINF:-1 group-title="📺央视频道",CCTV-1
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv1hd
+#EXTINF:-1 group-title="📺央视频道",CCTV-1
 http://198.204.228.26/live/cctv1hd.m3u8
 #EXTINF:-1 group-title="📺央视频道",CCTV-1
 http://74.91.26.218:82/live/cctv1hd.m3u8
-#EXTINF:-1 group-title="📺央视频道",CCTV-1
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv1hd
 #EXTINF:-1 group-title="📺央视频道",CCTV-2
-http://204.12.221.218:8181/3m1080p/cctv2.m3u8
-#EXTINF:-1 group-title="📺央视频道",CCTV-2
-http://192.151.150.154/live/cctv2hd.m3u8
+http://107.150.60.122/live/cctv2hd.m3u8
 #EXTINF:-1 group-title="📺央视频道",CCTV-2
 http://198.204.228.26/live/cctv2hd.m3u8
+#EXTINF:-1 group-title="📺央视频道",CCTV-2
+http://204.12.221.218:8181/3m1080p/cctv2.m3u8
 #EXTINF:-1 group-title="📺央视频道",CCTV-3
 http://107.150.60.122/live/cctv3hd.m3u8
 #EXTINF:-1 group-title="📺央视频道",CCTV-3
-http://74.91.26.218:82/live/cctv3hd.m3u8
-#EXTINF:-1 group-title="📺央视频道",CCTV-3
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv3hd
+#EXTINF:-1 group-title="📺央视频道",CCTV-3
+http://69.30.245.50/live/cctv3.m3u8
 #EXTINF:-1 group-title="📺央视频道",CCTV-4
 http://74.91.26.218:82/live/cctv4hd.m3u8
 #EXTINF:-1 group-title="📺央视频道",CCTV-4
-http://38.75.136.137:98/gslb/dsdqpub/cctv4k.m3u8?auth=testpub
+http://107.150.60.122/live/cctv4hd.m3u8
 #EXTINF:-1 group-title="📺央视频道",CCTV-4
 http://173.208.212.130:8181/1080p/cctv4.m3u8
 #EXTINF:-1 group-title="📺央视频道",CCTV-5
-http://38.75.136.137:98/gslb/dsdqpub/cctv5p.m3u8?auth=testpub
-#EXTINF:-1 group-title="📺央视频道",CCTV-5
 http://107.150.60.122/live/cctv5hd.m3u8
+#EXTINF:-1 group-title="📺央视频道",CCTV-5
+http://173.208.212.130:8181/720p/cctv5.m3u8
+#EXTINF:-1 group-title="📺央视频道",CCTV-5
+http://38.75.136.137:98/gslb/dsdqpub/cctv5p.m3u8?auth=testpub
 #EXTINF:-1 group-title="📺央视频道",CCTV-5+
 http://38.75.136.137:98/gslb/dsdqbv/cctv5p.m3u8?auth=test20251009
 #EXTINF:-1 group-title="📺央视频道",CCTV-6
-http://198.204.240.250:82/live/cctv6.m3u8
+http://69.30.245.50/live/cctv6.m3u8
 #EXTINF:-1 group-title="📺央视频道",CCTV-6
 http://198.204.228.26/live/cctv6hd.m3u8
 #EXTINF:-1 group-title="📺央视频道",CCTV-6
-http://69.30.245.50/live/cctv6.m3u8
-#EXTINF:-1 group-title="📺央视频道",CCTV-7
-http://69.30.245.50/live/cctv7.m3u8
+http://198.204.240.250:82/live/cctv6.m3u8
 #EXTINF:-1 group-title="📺央视频道",CCTV-7
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv7hd
 #EXTINF:-1 group-title="📺央视频道",CCTV-7
-http://74.91.26.218:82/live/cctv7hd.m3u8
-#EXTINF:-1 group-title="📺央视频道",CCTV-8
-http://69.30.245.50/live/cctv8.m3u8
+http://107.150.60.122/live/cctv7hd.m3u8
+#EXTINF:-1 group-title="📺央视频道",CCTV-7
+http://69.30.245.50/live/cctv7.m3u8
 #EXTINF:-1 group-title="📺央视频道",CCTV-8
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv8k
 #EXTINF:-1 group-title="📺央视频道",CCTV-8
+http://69.30.245.50/live/cctv8.m3u8
+#EXTINF:-1 group-title="📺央视频道",CCTV-8
 http://74.91.26.218:82/live/cctv8hd.m3u8
-#EXTINF:-1 group-title="📺央视频道",CCTV-9
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv9hd
 #EXTINF:-1 group-title="📺央视频道",CCTV-9
 http://192.151.150.154/live/cctv9hd.m3u8
 #EXTINF:-1 group-title="📺央视频道",CCTV-9
 http://74.91.26.218:82/live/cctv9hd.m3u8
+#EXTINF:-1 group-title="📺央视频道",CCTV-9
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv9hd
 #EXTINF:-1 group-title="📺央视频道",CCTV-10
 http://38.75.136.137:98/gslb/dsdqbv/cctv10hd.m3u8?auth=test20251009
 #EXTINF:-1 group-title="卫视频道",东南卫视
@@ -146,31 +160,33 @@ http://bp-resource-dfl.bestv.cn/155/3/video.m3u8
 #EXTINF:-1 group-title="卫视频道",东方卫视4K
 https://bp-resource-dfl.bestv.cn/148/3/video.m3u8
 #EXTINF:-1 group-title="卫视频道",人间卫视
-https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8
+http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u
 #EXTINF:-1 group-title="卫视频道",内蒙古卫视
 http://play1-qk.nmtv.cn/live/1769652018126032.m3u8
 #EXTINF:-1 group-title="卫视频道",北京卫视
 http://173.208.212.130:8181/720p/bjws.m3u8
 #EXTINF:-1 group-title="卫视频道",天津卫视
 http://173.208.212.130:8181/720p/tjws.m3u8
+#EXTINF:-1 group-title="卫视频道",天津卫视
+http://222.169.85.8:9901/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="卫视频道",安徽卫视
 http://173.208.212.130:8181/720p/ahws.m3u8
+#EXTINF:-1 group-title="卫视频道",安徽卫视
+http://gmxw.7766.org:808/hls/40/index.m3u8
 #EXTINF:-1 group-title="卫视频道",山东卫视
 http://173.208.212.130:8181/720p/sdws.m3u8
+#EXTINF:-1 group-title="卫视频道",山西卫视
+http://119.39.9.8:9901/tsfile/live/0118_1.m3u8
 #EXTINF:-1 group-title="卫视频道",广东卫视
 http://173.208.212.130:8181/720p/gdws.m3u8
 #EXTINF:-1 group-title="卫视频道",广东卫视
-https://txmov2.a.kwimgs.com/upic/2023/01/26/09/BMjAyMzAxMjYwOTE3NDVfNzM5MzQzNzIyXzk0NjI1OTUwNTA3XzBfMw==_b_B81ddda927d33445d544befd008e60109.mp4
+http://222.169.85.8:9901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="卫视频道",延边卫视
-https://srs.iyb983.cn:443/video/CYS/index.m3u8
+http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8#
 #EXTINF:-1 group-title="卫视频道",江苏卫视
 http://173.208.212.130:8181/720p/jsws.m3u8
-#EXTINF:-1 group-title="卫视频道",江西卫视
-http://112.27.5.218:9901/tsfile/live/faacts/0138_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="卫视频道",浙江卫视
 http://ali-m-l.cztv.com:80/channels/lantian/channel001/1080p.m3u8
-#EXTINF:-1 group-title="卫视频道",深圳卫视
-http://gmxw.7766.org:808/hls/45/index.m3u8
 #EXTINF:-1 group-title="卫视频道",湖南卫视
 http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
 #EXTINF:-1 group-title="卫视频道",苏州4K
@@ -206,7 +222,7 @@ https://live.metshop.top/huya/29465853
 #EXTINF:-1 group-title="电影频道",宇宙科幻合集
 https://live.metshop.top/huya/11342428
 #EXTINF:-1 group-title="电影频道",寻秦记
-https://live.metshop.top/huya/29465848
+https://live.metshop.top/huya/30080146
 #EXTINF:-1 group-title="电影频道",封神榜
 https://live.metshop.top/huya/29465849
 #EXTINF:-1 group-title="电影频道",射雕英雄传
@@ -241,16 +257,6 @@ https://live.metshop.top/huya/11601968
 https://live.metshop.top/huya/23863804
 #EXTINF:-1 group-title="电影频道",洗冤录
 https://live.metshop.top/huya/29465851
-#EXTINF:-1 group-title="电影频道",浙江教科影视
-http://ali-vl.cztv.com/channels/lantian/channel004/360p.m3u8
-#EXTINF:-1 group-title="电影频道",狄仁杰电影
-https://live.metshop.top/huya/30080229
-#EXTINF:-1 group-title="电影频道",玄幻电影
-https://live.metshop.top/huya/11342414
-#EXTINF:-1 group-title="电影频道",王晶电影
-https://live.metshop.top/huya/11602058
-#EXTINF:-1 group-title="电影频道",甄子丹电影
-https://live.metshop.top/huya/11352935
 #EXTINF:-1 group-title="4K频道",4K60PHLG-HEVC-EAC3测试
 https://cdn.jsdelivr.net/gh/feiyang666999/testvideo/hlg4kvideo/playlist.m3u8
 #EXTINF:-1 group-title="4K频道",4K60PSDR-H264-AAC测试
@@ -261,6 +267,8 @@ https://lunbo.ottiptv.cc/yy/1382851580
 https://lunbo.ottiptv.cc/yy/37880083
 #EXTINF:-1 group-title="zonghe",24h 我爱我家 喜剧
 https://lunbo.ottiptv.cc/yy/1356212303
+#EXTINF:-1 group-title="zonghe",83射雕英雄传
+https://lunbo.ottiptv.cc/yy/1354210357
 #EXTINF:-1 group-title="zonghe",1930年代经典电影
 https://lunbo.ottiptv.cc/yy/1356363815
 #EXTINF:-1 group-title="zonghe",8090年的热血与回忆
@@ -268,17 +276,15 @@ https://lunbo.ottiptv.cc/yy/1356243352
 #EXTINF:-1 group-title="zonghe",PK地球神
 https://lunbo.ottiptv.cc/yy/1382736872
 #EXTINF:-1 group-title="zonghe",YY用户
-https://lunbo.ottiptv.cc/yy/1382736885
-#EXTINF:-1 group-title="zonghe",YY用户
 https://lunbo.ottiptv.cc/yy/1382736795
 #EXTINF:-1 group-title="zonghe",YY用户
-https://lunbo.ottiptv.cc/yy/1382851575
+https://lunbo.ottiptv.cc/yy/1382851540
+#EXTINF:-1 group-title="zonghe",YY用户
+https://lunbo.ottiptv.cc/yy/1382736838
 #EXTINF:-1 group-title="zonghe",一代经典电影，我很快乐
 https://lunbo.ottiptv.cc/yy/1354932420
 #EXTINF:-1 group-title="zonghe",史诗级科幻电影-阿凡达
 https://lunbo.ottiptv.cc/yy/1382735577
-#EXTINF:-1 group-title="zonghe",国产动作电影
-https://lunbo.ottiptv.cc/yy/1382736858
 #EXTINF:-1 group-title="zonghe",国产大片电影
 https://lunbo.ottiptv.cc/yy/1354926655
 #EXTINF:-1 group-title="zonghe",国产电影-就是闹着玩的
@@ -291,16 +297,10 @@ https://lunbo.ottiptv.cc/yy/1354936201
 https://lunbo.ottiptv.cc/yy/1382736806
 #EXTINF:-1 group-title="zonghe",大进军全集：红色系列电影
 https://lunbo.ottiptv.cc/yy/1382745083
-#EXTINF:-1 group-title="zonghe",岳云鹏宋小宝也来演电影了？
-https://lunbo.ottiptv.cc/yy/1354926612
-#EXTINF:-1 group-title="zonghe",影视小艺
-https://lunbo.ottiptv.cc/yy/1382737886
 #EXTINF:-1 group-title="zonghe",恐怖电影
 https://lunbo.ottiptv.cc/yy/24066336
 #EXTINF:-1 group-title="zonghe",末日系列-外国电影合集
 https://lunbo.ottiptv.cc/yy/1354889019
-#EXTINF:-1 group-title="zonghe",林正英-经典电影
-https://lunbo.ottiptv.cc/yy/34229877
 #EXTINF:-1 group-title="zonghe",林正英僵尸片电影播放中.
 https://lunbo.ottiptv.cc/yy/1454088622
 #EXTINF:-1 group-title="zonghe",爆笑电影！王牌大贱谍2-3
@@ -333,8 +333,12 @@ https://lunbo.ottiptv.cc/yy/1382745096
 https://lunbo.ottiptv.cc/yy/1354930912
 #EXTINF:-1 group-title="zonghe",野山鹰-影视剧
 https://lunbo.ottiptv.cc/yy/1354932395
+#EXTINF:-1 group-title="一起看",4号流水线的李小花
+https://lunbo.ottiptv.cc/huya/11601957
 #EXTINF:-1 group-title="一起看",7喜先生
 https://lunbo.ottiptv.cc/huya/11342421
+#EXTINF:-1 group-title="一起看",77宠物队长
+https://lunbo.ottiptv.cc/huya/10875560
 #EXTINF:-1 group-title="一起看",--娇妹
 https://lunbo.ottiptv.cc/huya/11342404
 #EXTINF:-1 group-title="一起看",-惟美
@@ -343,12 +347,8 @@ https://lunbo.ottiptv.cc/huya/11352885
 https://lunbo.ottiptv.cc/huya/11342393
 #EXTINF:-1 group-title="一起看",AA黑道千金王姐
 https://lunbo.ottiptv.cc/huya/22129776
-#EXTINF:-1 group-title="一起看",ByDiy
-https://lunbo.ottiptv.cc/huya/20985807
-#EXTINF:-1 group-title="一起看",CRE8轰脑循环
-https://lunbo.ottiptv.cc/huya/21028268
-#EXTINF:-1 group-title="一起看",亮哥讲电影2
-https://lunbo.ottiptv.cc/huya/21059622
+#EXTINF:-1 group-title="一起看",AKIHITO
+https://lunbo.ottiptv.cc/huya/20985792
 #EXTINF:-1 group-title="一起看",亮哥讲电影2
 https://lunbo.ottiptv.cc/huya/29982687
 #EXTINF:-1 group-title="一起看",冒险电影放映厅
@@ -365,8 +365,8 @@ https://lunbo.ottiptv.cc/douyu/9824094
 https://lunbo.ottiptv.cc/huya/26355847
 #EXTINF:-1 group-title="一起看",悬疑电影放映厅
 https://lunbo.ottiptv.cc/huya/29982641
-#EXTINF:-1 group-title="一起看",惊悚电影放映厅
-https://lunbo.ottiptv.cc/huya/26355795
+#EXTINF:-1 group-title="一起看",战争电影放映厅
+https://lunbo.ottiptv.cc/huya/21059618
 #EXTINF:-1 group-title="一起看",扁豆看电影2
 https://lunbo.ottiptv.cc/huya/21059623
 #EXTINF:-1 group-title="一起看",武侠电影放映厅
@@ -379,11 +379,17 @@ https://lunbo.ottiptv.cc/huya/29982678
 https://lunbo.ottiptv.cc/huya/29982639
 #EXTINF:-1 group-title="一起看",电影旅者
 https://lunbo.ottiptv.cc/huya/20969136
+#EXTINF:-1 group-title="一起看",电影最TOP2
+https://lunbo.ottiptv.cc/huya/29982676
+#EXTINF:-1 group-title="一起看",粤语电影放映厅
+https://lunbo.ottiptv.cc/huya/21059572
 #EXTINF:-1 group-title="一起看",虎牙影院
 https://lunbo.ottiptv.cc/huya/11601968
-#EXTINF:-1 group-title="列表更新时间",2026-12-27 05:14:38
+#EXTINF:-1 group-title="一起看",越哥说电影2
+https://lunbo.ottiptv.cc/huya/29982680
+#EXTINF:-1 group-title="列表更新时间",2026-12-27 09:06:43
 https://cdn.jsdelivr.net/gh/feiyang666999/testvideo/time/time.mp4
-#EXTINF:-1 group-title="列表更新时间",2026-12-27 05:14:42
+#EXTINF:-1 group-title="列表更新时间",2026-12-27 09:06:47
 https://cdn.jsdelivr.net/gh/feiyang666999/testvideo/time/time.mp4
 #EXTINF:-1 group-title="原创",A皮皮
 https://lunbo.ottiptv.cc/huya/30375641
@@ -391,6 +397,8 @@ https://lunbo.ottiptv.cc/huya/30375641
 https://lunbo.ottiptv.cc/huya/24720260
 #EXTINF:-1 group-title="原创",亮哥讲电影
 https://lunbo.ottiptv.cc/huya/16144175
+#EXTINF:-1 group-title="原创",入梦影视
+https://lunbo.ottiptv.cc/huya/31121607
 #EXTINF:-1 group-title="原创",几寒电影
 https://lunbo.ottiptv.cc/huya/30296971
 #EXTINF:-1 group-title="原创",吾聊电影
@@ -411,20 +419,16 @@ https://lunbo.ottiptv.cc/huya/15870999
 https://lunbo.ottiptv.cc/huya/29868594
 #EXTINF:-1 group-title="原创",悠悠爱电影
 https://lunbo.ottiptv.cc/huya/30611864
-#EXTINF:-1 group-title="原创",惊奇小剧场
-https://lunbo.ottiptv.cc/huya/30373013
-#EXTINF:-1 group-title="原创",惜春剧场
-https://lunbo.ottiptv.cc/huya/30539411
 #EXTINF:-1 group-title="原创",扁豆看电影
 https://lunbo.ottiptv.cc/huya/16028551
-#EXTINF:-1 group-title="原创",拾光剧场
-https://lunbo.ottiptv.cc/huya/30539264
+#EXTINF:-1 group-title="原创",楚门聊电影
+https://lunbo.ottiptv.cc/huya/16507906
 #EXTINF:-1 group-title="原创",止戈电影
 https://lunbo.ottiptv.cc/huya/19863777
-#EXTINF:-1 group-title="原创",浅浅爱电影
-https://lunbo.ottiptv.cc/huya/31274232
 #EXTINF:-1 group-title="原创",涵哥评电影
 https://lunbo.ottiptv.cc/huya/16865726
+#EXTINF:-1 group-title="原创",熊妹撩电影
+https://lunbo.ottiptv.cc/huya/15966357
 #EXTINF:-1 group-title="原创",电影探长官方
 https://lunbo.ottiptv.cc/huya/30277705
 #EXTINF:-1 group-title="原创",电影最TOP
@@ -443,12 +447,8 @@ https://lunbo.ottiptv.cc/huya/24396474
 https://lunbo.ottiptv.cc/huya/30292086
 #EXTINF:-1 group-title="原创",青年电影馆
 https://lunbo.ottiptv.cc/huya/21388479
-#EXTINF:-1 group-title="原创",飞燕剧场
-https://lunbo.ottiptv.cc/huya/30705109
 #EXTINF:-1 group-title="原创",鱼丸说电影
 https://lunbo.ottiptv.cc/huya/16615910
-#EXTINF:-1 group-title="原创",齐鲁影视
-https://lunbo.ottiptv.cc/huya/29807061
 #EXTINF:-1 group-title="原创IP",3说电影
 https://lunbo.ottiptv.cc/douyu/9643264
 #EXTINF:-1 group-title="原创IP",28岁电影
@@ -572,44 +572,46 @@ http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8
 #EXTINF:-1 group-title="地方频道",句容影院
 http://jrlive.jrntv.com/live/_definst_/yingshis/chunklist_w1994429382.m3u8?zjiangsd
 #EXTINF:-1 group-title="🇨🇳IPV4线路",CCTV1
-http://38.75.136.137:98/gslb/dsdqpub/cctv1hd.m3u8?auth=testpub
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv1hd
+#EXTINF:-1 group-title="🇨🇳IPV4线路",CCTV1
+http://122.136.195.178:8085/hls/1/index.m3u8
 #EXTINF:-1 group-title="🇨🇳IPV4线路",CCTV1
 http://218.104.239.114:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="🇨🇳IPV4线路",CCTV1
-http://120.237.39.10:9901/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 group-title="🇨🇳IPV4线路",CCTV-2
 https://p2.bdstatic.com/rtmp.liveshow.lss-user.baidubce.com/live/stream_bduid_6488563992_8982723413/merged_1707497046297_88536_25144_41936.m3u8
 #EXTINF:-1 group-title="🇨🇳IPV4线路",CCTV2
-http://218.104.239.114:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
+http://8.134.101.151/cctvnews.php?id=cctv2
 #EXTINF:-1 group-title="🇨🇳IPV4线路",CCTV2
-http://124.90.45.52:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
+http://go.kdsvip.top/ysp/cctv2
 #EXTINF:-1 group-title="🇨🇳IPV4线路",CCTV2
 http://122.136.195.178:8085/hls/2/index.m3u8
 #EXTINF:-1 group-title="🇨🇳IPV4线路",CCTV3
 http://38.75.136.137:98/gslb/dsdqbv/cctv3hd.m3u8?auth=test20251009
 #EXTINF:-1 group-title="🇨🇳IPV4线路",CCTV3
-http://192.151.150.154/live/cctv3hd.m3u8
+http://107.150.60.122/live/cctv3hd.m3u8
 #EXTINF:-1 group-title="🇨🇳IPV4线路",CCTV3
-http://173.208.234.146/live/cctv3.m3u8
+http://121.57.88.206:898/hls/3/index.m3u8
 #EXTINF:-1 group-title="🇨🇳IPV4线路",CCTV4
 http://173.208.234.146/live/cctv4.m3u8
 #EXTINF:-1 group-title="🇨🇳IPV4线路",CCTV4
-http://112.123.243.37:50085/tsfile/live/0004_1.m3u8?key=txiptv&playlive=0&authid=0
+http://218.104.239.114:9901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="🇨🇳IPV4线路",CCTV4
+http://122.136.195.178:8085/hls/4/index.m3u8
 #EXTINF:-1 group-title="🇨🇳IPV4线路",CCTV4K
 http://104.152.209.49:8181/720p/cctv4k.m3u8
-#EXTINF:-1 group-title="🇨🇳IPV4线路",CCTV-5
-http://38.75.136.137:98/gslb/dsdqbv/cctv5hd.m3u8?auth=test20251009
-#EXTINF:-1 group-title="🇨🇳IPV4线路",CCTV-5
-http://38.75.136.137:98/gslb/dsdqpub/cctv5hd.m3u8?auth=testpub
+#EXTINF:-1 group-title="🇨🇳IPV4线路",CCTV4K
+http://38.75.136.137:98/gslb/dsdqbv/cctv4k.m3u8?auth=test20251009
+#EXTINF:-1 group-title="🇨🇳IPV4线路",CCTV4K
+http://198.204.228.26/live/cctv4k.m3u8
 #EXTINF:-1 group-title="🇨🇳IPV4线路",CCTV-5
 http://38.75.136.137:98/gslb/dsdqpub/cctv5p.m3u8?auth=testpub
 #EXTINF:-1 group-title="🇨🇳IPV4线路",CCTV5
-http://go.kdsvip.top/ysp/cctv5
+http://221.226.51.220:50081/newlive/live/hls/5/live.m3u8
 #EXTINF:-1 group-title="🇨🇳IPV4线路",CCTV5
-http://36.110.54.118:866/hls/5/index.m3u8
+http://124.90.45.52:9901/tsfile/live/1016_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="🇨🇳IPV4线路",CCTV5+
-http://173.208.234.146/live/cctv5p.m3u8
+http://107.150.60.122/live/cctv5p.m3u8
 #EXTINF:-1 group-title="🇨🇳IPV4线路",CCTV5+
-http://45.192.97.170:8880/play/1837.m3u8
+http://121.29.157.84:7788/641886773
 #EXTINF:-1 group-title="🇨🇳IPV4线路",CCTV5+
-http://38.75.136.137:98/gslb/dsdqbv/cctv5p.m3u8?auth=test20251009
+http://go.kdsvip.top/ysp/cctv5p
