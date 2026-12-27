@@ -58,7 +58,7 @@
     },
     {
       "key": "vod_ffzy5_tv",
-      "name": "非凡资源（备）",
+      "name": "非凡资源",
       "type": 1,
       "api": "http://ffzy5.tv/api.php/provide/vod",
       "searchable": 1,
@@ -75,24 +75,6 @@
       "filterable": 1
     },
     {
-      "key": "vod_sdzyapi_com",
-      "name": "闪电资源(切)",
-      "type": 1,
-      "api": "http://sdzyapi.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "vod_taopianapi_com",
-      "name": "淘片采集",
-      "type": 1,
-      "api": "https://taopianapi.com/cjapi/mc/vod/json.html",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
       "key": "vod_caiji_diyizy_net",
       "name": "第一资源",
       "type": 1,
@@ -102,10 +84,28 @@
       "filterable": 1
     },
     {
+      "key": "vod_sdzyapi_com",
+      "name": "闪电资源(切)",
+      "type": 1,
+      "api": "http://sdzyapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "vod_jyzyapi_com",
       "name": "金鹰资源",
       "type": 1,
       "api": "https://jyzyapi.com/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "vod_taopianapi_com",
+      "name": "淘片采集",
+      "type": 1,
+      "api": "https://taopianapi.com/cjapi/mc/vod/json.html",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
